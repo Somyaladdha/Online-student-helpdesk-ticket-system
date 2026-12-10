@@ -1,0 +1,29 @@
+# =============================================================================
+# Database Configuration Template (DO NOT COMMIT SENSITIVE PASSWORDS)
+#
+# Instructions:
+# 1. Copy this file to 'db.properties' in the same folder (src/main/resources/).
+# 2. Update with your local MySQL 8.0 credentials.
+# 3. 'db.properties' is ignored by Git (.gitignore) to keep credentials safe.
+#
+# Alternatively, you may set environment variables:
+#   DB_URL=jdbc:mysql://localhost:3306/helpdesk_db
+#   DB_USER=root
+#   DB_PASSWORD=your_password
+# =============================================================================
+
+# JDBC Connection URL for MySQL 8.0
+# allowPublicKeyRetrieval=true is required for MySQL 8.0's default caching_sha2_password authentication
+db.url=jdbc:mysql://localhost:3306/helpdesk_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+# Database User
+db.user=root
+
+# Database Password (leave blank in template; specify in private db.properties or via DB_PASSWORD env var)
+db.password=
+
+# Connection Settings
+db.pool.maxTotal=10
+db.pool.maxIdle=5
+db.pool.minIdle=1
+db.loginTimeoutSeconds=5
